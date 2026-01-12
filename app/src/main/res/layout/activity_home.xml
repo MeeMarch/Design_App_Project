@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AbsoluteLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FDEDED"
+    tools:context=".Home">
+
+    <ImageView
+        android:id="@+id/imageView25"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_x="0dp"
+        android:layout_y="0dp"
+        app:srcCompat="@drawable/home" />
+
+    <TextView
+        android:id="@+id/textView8"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_x="39dp"
+        android:layout_y="24dp"
+        android:background="#FDEDED"
+        android:fontFamily="@font/nunito_bold"
+        android:text="Welcome"
+        android:textColor="#A281D9" />
+
+    <TextView
+        android:id="@+id/nameHome"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_x="39dp"
+        android:layout_y="45dp"
+        android:background="#FDEDED"
+        android:fontFamily="@font/nunito_bold"
+        android:text="Name"
+        android:textColor="#000000"
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/textView10"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_x="170dp"
+        android:layout_y="118dp"
+        android:fontFamily="@font/nunito_bold"
+        android:text="Period:"
+        android:textColor="#FDFDFD"
+        android:textSize="22sp" />
+
+    <TextView
+        android:id="@+id/textView12"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_x="141dp"
+        android:layout_y="211dp"
+        android:fontFamily="@font/nunito_bold"
+        android:text="Possible Pregnancy:"
+        android:textColor="#FDFDFD"
+        android:textSize="14sp" />
+
+    <TextView
+        android:id="@+id/pregnan"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_x="187dp"
+        android:layout_y="233dp"
+        android:fontFamily="@font/nunito_bold"
+        android:text="1%"
+        android:textColor="#FFE299"
+        android:textSize="26sp" />
+
+    <TextView
+        android:id="@+id/dayPeriod"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_x="148dp"
+        android:layout_y="148dp"
+        android:fontFamily="@font/nunito_black"
+        android:text="Day 2"
+        android:textColor="#FDFDFD"
+        android:textSize="42sp" />
+
+    <ImageView
+        android:id="@+id/imageView27"
+        android:layout_width="411dp"
+        android:layout_height="wrap_content"
+        android:layout_x="2dp"
+        android:layout_y="323dp"
+        app:srcCompat="@drawable/date" />
+
+    <ImageButton
+        android:id="@+id/calenButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_x="28dp"
+        android:layout_y="286dp"
+        android:background="@android:color/transparent"
+        app:srcCompat="@drawable/month" />
+
+    <ScrollView
+        android:layout_width="359dp"
+        android:layout_height="419dp"
+        android:layout_x="26dp"
+        android:layout_y="427dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="horizontal">
+
+                <ImageButton
+                    android:id="@+id/moodBT"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:background="@android:color/transparent"
+                    app:srcCompat="@drawable/mood" />
+
+                <Space
+                    android:layout_width="14dp"
+                    android:layout_height="match_parent" />
+
+                <AbsoluteLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+
+                    <ImageView
+                        android:id="@+id/imageView31"
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        app:srcCompat="@drawable/bgbmi" />
+
+                    <TextView
+                        android:id="@+id/texttt"
+                        android:layout_width="144dp"
+                        android:layout_height="38dp"
+                        android:layout_x="4dp"
+                        android:layout_y="14dp"
+                        android:fontFamily="@font/nunito_bold"
+                        android:gravity="center"
+                        android:text="Pill Reminder"
+                        android:textAlignment="center"
+                        android:textColor="#802C2C"
+                        android:textSize="18sp" />
+
+                    <TextView
+                        android:id="@+id/textView13"
+                        android:layout_width="109dp"
+                        android:layout_height="wrap_content"
+                        android:layout_x="18dp"
+                        android:layout_y="48dp"
+                        android:text="Set a reminder to take your birth control pill"
+                        android:textAlignment="center"
+                        android:textSize="11sp" />
+
+                    <ImageView
+                        android:id="@+id/imageView52"
+                        android:layout_width="96dp"
+                        android:layout_height="84dp"
+                        android:layout_x="133dp"
+                        android:layout_y="44dp"
+                        app:srcCompat="@drawable/clock" />
+
+                    <Button
+                        android:id="@+id/alarmBT"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_x="13dp"
+                        android:layout_y="81dp"
+                        android:text="Set Alarm"
+                        android:textSize="14sp" />
+
+                </AbsoluteLayout>
+
+            </LinearLayout>
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="14dp" />
+
+            <ImageView
+                android:id="@+id/imageView32"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                app:srcCompat="@drawable/a" />
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="14dp" />
+
+            <ImageView
+                android:id="@+id/imageView33"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                app:srcCompat="@drawable/aa" />
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="14dp" />
+
+            <ImageView
+                android:id="@+id/imageView34"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                app:srcCompat="@drawable/aaa" />
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="14dp" />
+
+            <ImageView
+                android:id="@+id/imageView35"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                app:srcCompat="@drawable/aaaa" />
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="14dp" />
+
+            <ImageView
+                android:id="@+id/imageView36"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                app:srcCompat="@drawable/aaaaa" />
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="14dp" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</AbsoluteLayout>

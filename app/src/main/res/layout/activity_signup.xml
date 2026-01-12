@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AbsoluteLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF9F0"
+    tools:context=".Signup">
+
+    <ImageView
+        android:id="@+id/imageView15"
+        android:layout_width="411dp"
+        android:layout_height="wrap_content"
+        android:layout_x="-2dp"
+        android:layout_y="181dp"
+        app:srcCompat="@drawable/userup" />
+
+    <ImageView
+        android:id="@+id/imageView17"
+        android:layout_width="411dp"
+        android:layout_height="wrap_content"
+        android:layout_x="-2dp"
+        android:layout_y="326dp"
+        app:srcCompat="@drawable/passup" />
+
+    <ImageView
+        android:id="@+id/imageView13"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_x="100dp"
+        android:layout_y="24dp"
+        app:srcCompat="@drawable/create" />
+
+    <ImageView
+        android:id="@+id/imageView14"
+        android:layout_width="410dp"
+        android:layout_height="wrap_content"
+        android:layout_x="2dp"
+        android:layout_y="148dp"
+        app:srcCompat="@drawable/lineup" />
+
+    <Button
+        android:id="@+id/createaccBT"
+        android:layout_width="202dp"
+        android:layout_height="69dp"
+        android:layout_x="94dp"
+        android:layout_y="401dp"
+        android:backgroundTint="#F77577"
+        android:fontFamily="@font/nunito_bold"
+        android:text="Sign up"
+        android:textSize="24sp" />
+
+    <Button
+        android:id="@+id/backsigninBT"
+        android:layout_width="57dp"
+        android:layout_height="16dp"
+        android:layout_x="248dp"
+        android:layout_y="477dp"
+        android:background="@android:color/transparent" />
+
+    <ImageView
+        android:id="@+id/imageView12"
+        android:layout_width="411dp"
+        android:layout_height="wrap_content"
+        android:layout_x="2dp"
+        android:layout_y="75dp"
+        app:srcCompat="@drawable/goup" />
+
+    <ImageView
+        android:id="@+id/imageView16"
+        android:layout_width="411dp"
+        android:layout_height="wrap_content"
+        android:layout_x="-1dp"
+        android:layout_y="253dp"
+        app:srcCompat="@drawable/eup" />
+
+    <ImageView
+        android:id="@+id/imageView18"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_x="85dp"
+        android:layout_y="478dp"
+        app:srcCompat="@drawable/already" />
+
+    <ImageView
+        android:id="@+id/imageView20"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_x="4dp"
+        android:layout_y="461dp"
+        app:srcCompat="@drawable/signin" />
+
+    <EditText
+        android:id="@+id/usersign"
+        android:layout_width="241dp"
+        android:layout_height="wrap_content"
+        android:layout_x="94dp"
+        android:layout_y="206dp"
+        android:background="#FCF5FD"
+        android:backgroundTint="#FDFDFD"
+        android:ems="10"
+        android:fontFamily="@font/lato"
+        android:hint="Username"
+        android:inputType="text" />
+
+    <EditText
+        android:id="@+id/emailsign"
+        android:layout_width="243dp"
+        android:layout_height="wrap_content"
+        android:layout_x="95dp"
+        android:layout_y="279dp"
+        android:background="#FDFDFD"
+        android:backgroundTint="#FDFDFD"
+        android:ems="10"
+        android:fontFamily="@font/lato"
+        android:hint="E-mail"
+        android:inputType="textEmailAddress" />
+
+    <EditText
+        android:id="@+id/passwordsign"
+        android:layout_width="239dp"
+        android:layout_height="wrap_content"
+        android:layout_x="97dp"
+        android:layout_y="351dp"
+        android:background="#FDFDFD"
+        android:backgroundTint="#FDFDFD"
+        android:ems="10"
+        android:fontFamily="@font/lato"
+        android:hint="Password"
+        android:inputType="textPassword" />
+
+</AbsoluteLayout>

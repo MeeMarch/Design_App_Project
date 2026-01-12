@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AbsoluteLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFEFEF"
+    tools:context=".Alarm">
+
+    <ImageView
+        android:id="@+id/imageView53"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_x="0dp"
+        android:layout_y="102dp"
+        app:srcCompat="@drawable/pill" />
+
+    <TextView
+        android:id="@+id/textView24"
+        android:layout_width="354dp"
+        android:layout_height="wrap_content"
+        android:layout_x="28dp"
+        android:layout_y="33dp"
+        android:fontFamily="@font/nunito_bold"
+        android:text="Take Your Pill On Time!"
+        android:textAlignment="center"
+        android:textSize="30sp" />
+
+    <ImageView
+        android:id="@+id/imageView55"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_x="37dp"
+        android:layout_y="537dp"
+        app:srcCompat="@drawable/box" />
+
+    <EditText
+        android:id="@+id/etHour"
+        android:layout_width="141dp"
+        android:layout_height="wrap_content"
+        android:layout_x="53dp"
+        android:layout_y="542dp"
+        android:background="@android:color/transparent"
+        android:ems="10"
+        android:fontFamily="@font/nunito_bold"
+        android:hint="Hour"
+        android:inputType="number"
+        android:textAlignment="center"
+        android:textSize="30sp" />
+
+    <TextView
+        android:id="@+id/textView25"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_x="199dp"
+        android:layout_y="542dp"
+        android:fontFamily="@font/nunito_bold"
+        android:text=":"
+        android:textSize="30sp" />
+
+    <EditText
+        android:id="@+id/etMinute"
+        android:layout_width="141dp"
+        android:layout_height="wrap_content"
+        android:layout_x="212dp"
+        android:layout_y="542dp"
+        android:background="@android:color/transparent"
+        android:ems="10"
+        android:fontFamily="@font/nunito_bold"
+        android:hint="Minute"
+        android:inputType="number"
+        android:textAlignment="center"
+        android:textSize="30sp" />
+
+    <Button
+        android:id="@+id/btnTime"
+        android:layout_width="272dp"
+        android:layout_height="69dp"
+        android:layout_x="69dp"
+        android:layout_y="620dp"
+        android:backgroundTint="#F77577"
+        android:fontFamily="@font/nunito_bold"
+        android:text="Set Time"
+        android:textSize="24sp" />
+
+    <Button
+        android:id="@+id/btnAlarm"
+        android:layout_width="186dp"
+        android:layout_height="69dp"
+        android:layout_x="17dp"
+        android:layout_y="713dp"
+        android:backgroundTint="#D1C3F6"
+        android:fontFamily="@font/nunito_bold"
+        android:text="Set Alarm"
+        android:textColor="#2F2E2E"
+        android:textSize="24sp" />
+
+    <Button
+        android:id="@+id/btnHome"
+        android:layout_width="186dp"
+        android:layout_height="69dp"
+        android:layout_x="211dp"
+        android:layout_y="713dp"
+        android:backgroundTint="#D1C3F6"
+        android:fontFamily="@font/nunito_bold"
+        android:text="Back home"
+        android:textColor="#2F2E2E"
+        android:textSize="24sp" />
+
+</AbsoluteLayout>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AbsoluteLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF9F0"
+    tools:context=".Showname">
+
+    <TextView
+        android:id="@+id/textView3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="68dp"
+        android:layout_marginEnd="69dp"
+        android:layout_x="-2dp"
+        android:layout_y="403dp"
+        android:fontFamily="@font/nunito_bold"
+        android:text="Nice to meet you,"
+        android:textAlignment="center"
+        android:textSize="34sp" />
+
+    <TextView
+        android:id="@+id/showName"
+        android:layout_width="408dp"
+        android:layout_height="66dp"
+        android:layout_marginStart="68dp"
+        android:layout_marginEnd="71dp"
+        android:layout_marginBottom="349dp"
+        android:layout_x="1dp"
+        android:layout_y="452dp"
+        android:fontFamily="@font/nunito_bold"
+        android:text="Name"
+        android:textAlignment="center"
+        android:textSize="34sp" />
+
+    <ImageView
+        android:id="@+id/imageView21"
+        android:layout_width="match_parent"
+        android:layout_height="169dp"
+        android:layout_x="0dp"
+        android:layout_y="253dp"
+        app:srcCompat="@drawable/splash" />
+
+</AbsoluteLayout>

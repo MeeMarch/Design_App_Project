@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AbsoluteLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FDFDFD"
+    tools:context=".Happy">
+
+    <ImageView
+        android:id="@+id/imageView26"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_x="0dp"
+        android:layout_y="-7dp"
+        app:srcCompat="@drawable/shappy" />
+
+    <TextView
+        android:id="@+id/textView18"
+        android:layout_width="263dp"
+        android:layout_height="wrap_content"
+        android:layout_x="32dp"
+        android:layout_y="42dp"
+        android:fontFamily="@font/bebas_neue"
+        android:text="Feeling happy? Embrace the moment!"
+        android:textSize="48sp" />
+
+    <EditText
+        android:id="@+id/editTextText"
+        android:layout_width="167dp"
+        android:layout_height="68dp"
+        android:layout_x="30dp"
+        android:layout_y="269dp"
+        android:background="@android:color/transparent"
+        android:ems="10"
+        android:hint="Share your HAPPINESS"
+        android:inputType="text"
+        android:textAlignment="center"
+        android:textSize="14sp" />
+
+    <ScrollView
+        android:layout_width="373dp"
+        android:layout_height="353dp"
+        android:layout_x="17dp"
+        android:layout_y="382dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/textView19"
+                android:layout_width="match_parent"
+                android:layout_height="235dp"
+                android:fontFamily="@font/nunito_semibold_italic"
+                android:text="Feeling joyful? That’s amazing! Happiness is meant to be shared. Take a moment to appreciate what made you happy today—was it a small success, a kind word, or simply a peaceful moment? Spread the positivity by calling a loved one, treating yourself to your favorite snack, or even writing down what made you smile. Want to keep the good vibes going? Try foods that boost serotonin, like dark chocolate, bananas, or nuts. If you have energy to spare, a short dance session or a fun walk outside will amplify your happiness even more!"
+                android:textSize="15sp" />
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="14dp" />
+
+            <TextView
+                android:id="@+id/textView20"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/nunito_bold"
+                android:text="Recommended"
+                android:textSize="16sp" />
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:id="@+id/imageView29"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        app:srcCompat="@drawable/hchoco" />
+
+                    <Space
+                        android:layout_width="18dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1" />
+
+                    <ImageView
+                        android:id="@+id/imageView40"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        app:srcCompat="@drawable/hbanana" />
+
+                    <Space
+                        android:layout_width="18dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1" />
+
+                    <ImageView
+                        android:id="@+id/imageView41"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        app:srcCompat="@drawable/hnut" />
+                </LinearLayout>
+            </HorizontalScrollView>
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="14dp" />
+
+            <ImageView
+                android:id="@+id/imageView43"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:srcCompat="@drawable/ah" />
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="14dp" />
+
+            <ImageView
+                android:id="@+id/imageView44"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:srcCompat="@drawable/ahh" />
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="14dp" />
+
+            <ImageView
+                android:id="@+id/imageView45"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:srcCompat="@drawable/ahhh" />
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="16dp" />
+
+        </LinearLayout>
+    </ScrollView>
+
+    <Button
+        android:id="@+id/happyHome"
+        android:layout_width="202dp"
+        android:layout_height="69dp"
+        android:layout_x="110dp"
+        android:layout_y="761dp"
+        android:backgroundTint="#FCECB5"
+        android:fontFamily="@font/nunito_bold"
+        android:text="HOME"
+        android:textColor="#000000"
+        android:textSize="24sp" />
+</AbsoluteLayout>
